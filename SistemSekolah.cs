@@ -17,13 +17,13 @@ public class Orang
         Console.WriteLine($"Halo, nama saya {Nama} dan saya berumur {Umur} tahun.");
     }
 
-    // ✅ DITAMBAHKAN: virtual agar bisa di-override subclass
+    
     public virtual void Aktivitas()
     {
         Console.WriteLine($"{Nama} sedang melakukan aktivitas umum.");
     }
 
-    // ✅ DITAMBAHKAN: InfoOrang()
+    
     public void InfoOrang()
     {
         Console.WriteLine($"Nama: {Nama}, Umur: {Umur} tahun");
@@ -45,7 +45,7 @@ class Siswa : Orang
         Console.WriteLine($"Saya adalah siswa kelas {Kelas}.");
     }
 
-    // ✅ DITAMBAHKAN: method Belajar()
+
     public void Belajar()
     {
         Console.WriteLine($"{Nama} sedang belajar di kelas {Kelas}.");
@@ -73,13 +73,13 @@ class Guru : Orang
         Console.WriteLine($"Saya adalah guru mata pelajaran {MataPelajaran}.");
     }
 
-    // ✅ DITAMBAHKAN: method Mengajar()
+    
     public void Mengajar()
     {
         Console.WriteLine($"{Nama} sedang mengajar {MataPelajaran}.");
     }
 
-    // ✅ DITAMBAHKAN: override Aktivitas()
+   
     public override void Aktivitas()
     {
         Console.WriteLine($"{Nama} aktivitasnya adalah mengajar {MataPelajaran}.");
@@ -92,13 +92,13 @@ class SiswaSD : Siswa
     {
     }
 
-    // ✅ DITAMBAHKAN: method Main() khusus SiswaSD
+
     public void Main()
     {
         Console.WriteLine($"{Nama} sedang bermain di lapangan SD.");
     }
 
-    // ✅ DITAMBAHKAN: override Aktivitas()
+    
     public override void Aktivitas()
     {
         Console.WriteLine($"{Nama} (Siswa SD) aktivitasnya adalah belajar dan bermain.");
@@ -111,13 +111,13 @@ class SiswaSMA : Siswa
     {
     }
 
-    // ✅ DITAMBAHKAN: method UjianNasional()
+   
     public void UjianNasional()
     {
         Console.WriteLine($"{Nama} sedang mempersiapkan Ujian Nasional.");
     }
 
-    // ✅ DITAMBAHKAN: override Aktivitas()
+   
     public override void Aktivitas()
     {
         Console.WriteLine($"{Nama} (Siswa SMA) aktivitasnya adalah belajar untuk Ujian Nasional.");
@@ -130,13 +130,13 @@ class GuruMatematika : Guru
     {
     }
 
-    // ✅ DITAMBAHKAN: method MengajarHitung()
+    
     public void MengajarHitung()
     {
         Console.WriteLine($"{Nama} sedang mengajar berhitung dan rumus matematika.");
     }
 
-    // ✅ DITAMBAHKAN: override Aktivitas()
+
     public override void Aktivitas()
     {
         Console.WriteLine($"{Nama} (Guru Matematika) aktivitasnya adalah mengajar hitung-hitungan.");
@@ -149,20 +149,21 @@ class GuruBahasa : Guru
     {
     }
 
-    // ✅ DITAMBAHKAN: method MengajarBahasa()
+
     public void MengajarBahasa()
     {
         Console.WriteLine($"{Nama} sedang mengajar tata bahasa dan membaca.");
     }
 
-    // ✅ DITAMBAHKAN: override Aktivitas()
+    
     public override void Aktivitas()
     {
         Console.WriteLine($"{Nama} (Guru Bahasa) aktivitasnya adalah mengajar bahasa.");
     }
 }
 
-// ✅ DITAMBAHKAN: Kelas Sekolah dengan koleksi Orang
+
+
 class Sekolah
 {
     private List<Orang> daftarOrang = new List<Orang>();
