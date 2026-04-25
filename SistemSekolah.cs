@@ -51,7 +51,7 @@ class Siswa : Orang
         Console.WriteLine($"{Nama} sedang belajar di kelas {Kelas}.");
     }
 
-    // ✅ DITAMBAHKAN: override Aktivitas()
+    
     public override void Aktivitas()
     {
         Console.WriteLine($"{Nama} aktivitasnya adalah belajar di kelas {Kelas}.");
